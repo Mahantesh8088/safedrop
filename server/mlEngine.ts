@@ -789,7 +789,7 @@ export function trainAllModels(records: SyntheticOrderRecord[], seed: number = 4
       overall_rto_rate: Number((sorted.reduce((a, r) => a + r.rto_label, 0) / n).toFixed(4)),
       cod_rto_rate: Number((codRecs.reduce((a, r) => a + r.rto_label, 0) / Math.max(1, codRecs.length)).toFixed(4)),
       prepaid_rto_rate: Number((prepaidRecs.reduce((a, r) => a + r.rto_label, 0) / Math.max(1, prepaidRecs.length)).toFixed(4)),
-      note: 'Synthetic-data evaluation results. Models trained on chronological 70/15/15 split with Platt calibration fit on validation fold. Node.js runtime executes a regularized second-order GBDT equivalent to CatBoost; standalone Python CatBoost + scikit-learn implementation is included in /backend.',
+      note: 'Synthetic-data evaluation results. Models trained on chronological 70/15/15 split with Platt calibration fit on validation fold. Node.js runtime executes a regularized second-order GBDT equivalent to CatBoost; standalone Python CatBoost + scikit-learn reference is included in docs/python-reference.',
     },
     priors,
     checkout: checkoutStage,

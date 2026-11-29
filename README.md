@@ -15,8 +15,8 @@ SafeDrop is a full-stack Cash-on-Delivery (COD) Return-to-Origin (RTO) risk mana
     - **Baseline**: L2-Regularized Logistic Regression with training-fold feature standardization.
     - **Main Model**: Regularized second-order Gradient Boosted Decision Trees (CatBoost-equivalent depth-3 GBDT) with **Platt Scaling probability calibration** fit strictly on the chronological validation split.
     - **Explainability**: Exact additive decision-path feature attributions (TreeSHAP-style marginal contributions) producing per-order contributing drivers and human-readable explanations.
-- **Python Companion (`/backend/`)**:
-  - Includes `requirements.txt` (FastAPI, Pydantic, SQLAlchemy, scikit-learn, CatBoost, SHAP) and the Python reference `decision_engine.py` for teams deploying the Python ML microservice separately.
+- **Python Companion (`docs/python-reference/`)**:
+  - Includes `requirements-reference.txt` (FastAPI, Pydantic, SQLAlchemy, scikit-learn, CatBoost, SHAP) and the Python reference `decision_engine.py` for teams deploying a Python ML microservice separately.
 
 ---
 
