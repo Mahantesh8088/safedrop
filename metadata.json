@@ -1,0 +1,6 @@
+{
+  "name": "SafeDrop — COD Risk Intelligence & ProofPay Engine",
+  "description": "AI-powered Cash-on-Delivery (COD) Return-to-Origin (RTO) risk management platform with ProofPay smart checkout, expected-loss dispatch engine, adaptive confirmation, and savings simulator for Indian e-commerce sellers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
